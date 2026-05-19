@@ -1,0 +1,18 @@
+# ── Patient / study data — NEVER commit ──────────────────────────────────
+data/raw/
+data/sdtm/
+data/adam/
+output/
+
+# ── SAS work files ────────────────────────────────────────────────────────
+*.sas7bdat
+*.sas7bndx
+*.sas7bcat
+*.log
+*.lst
+
+# ── OS / editor files ─────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
